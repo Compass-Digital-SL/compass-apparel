@@ -1,0 +1,10 @@
+{
+  "name": "compass-apparel",
+  "private": true,
+  "description": "OFFCUT, a Compass Digital concept landing page for an everyday T-shirt label (fictional).",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
