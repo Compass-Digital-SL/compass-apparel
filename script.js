@@ -174,7 +174,8 @@ function setupTag() {
   const sent = $('.sent');
   const errFront = $('[data-err="front"]', form);
   const errBack = $('[data-err="back"]', form);
-  const val = (n) => (form.elements[n] && form.elements[n].value || '').trim();
+  // namedItem, because form.elements.item is the collection's own item() method
+  const val = (n) => ((form.elements.namedItem(n) || {}).value || '').trim();
 
   const checkFront = () => {
     const missing = [];
